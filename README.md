@@ -12,6 +12,7 @@ My LeetCode practice solutions
 | [1002-find-common-characters](https://github.com/guptaaayush9101-sketch/LeetCode---Solutions/tree/master/1002-find-common-characters) |
 | [2006-count-number-of-pairs-with-absolute-difference-k](https://github.com/guptaaayush9101-sketch/LeetCode---Solutions/tree/master/2006-count-number-of-pairs-with-absolute-difference-k) |
 | [2131-longest-palindrome-by-concatenating-two-letter-words](https://github.com/guptaaayush9101-sketch/LeetCode---Solutions/tree/master/2131-longest-palindrome-by-concatenating-two-letter-words) |
+| [2657-find-the-prefix-common-array-of-two-arrays](https://github.com/guptaaayush9101-sketch/LeetCode---Solutions/tree/master/2657-find-the-prefix-common-array-of-two-arrays) |
 ## Binary Search
 |  |
 | ------- |
@@ -26,6 +27,7 @@ My LeetCode practice solutions
 | [1002-find-common-characters](https://github.com/guptaaayush9101-sketch/LeetCode---Solutions/tree/master/1002-find-common-characters) |
 | [2006-count-number-of-pairs-with-absolute-difference-k](https://github.com/guptaaayush9101-sketch/LeetCode---Solutions/tree/master/2006-count-number-of-pairs-with-absolute-difference-k) |
 | [2131-longest-palindrome-by-concatenating-two-letter-words](https://github.com/guptaaayush9101-sketch/LeetCode---Solutions/tree/master/2131-longest-palindrome-by-concatenating-two-letter-words) |
+| [2657-find-the-prefix-common-array-of-two-arrays](https://github.com/guptaaayush9101-sketch/LeetCode---Solutions/tree/master/2657-find-the-prefix-common-array-of-two-arrays) |
 ## String
 |  |
 | ------- |
@@ -55,4 +57,8 @@ My LeetCode practice solutions
 |  |
 | ------- |
 | [2131-longest-palindrome-by-concatenating-two-letter-words](https://github.com/guptaaayush9101-sketch/LeetCode---Solutions/tree/master/2131-longest-palindrome-by-concatenating-two-letter-words) |
+## Bit Manipulation
+|  |
+| ------- |
+| [2657-find-the-prefix-common-array-of-two-arrays](https://github.com/guptaaayush9101-sketch/LeetCode---Solutions/tree/master/2657-find-the-prefix-common-array-of-two-arrays) |
 <!---LeetCode Topics End-->
